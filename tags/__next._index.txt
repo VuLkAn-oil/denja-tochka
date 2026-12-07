@@ -1,0 +1,40 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/3kd0gwfm-w7nu.js"
+3:"/_next/static/chunks/0t1hhce1m6ck_.js"
+4:"/_next/static/chunks/0v2s381iozplq.js"
+5:I[39756,["$2","$3","$4"],"default"]
+6:I[37457,["$2","$3","$4"],"default"]
+7:I[44000,["$2","$3","$4"],"default"]
+8:I[94895,["$2","$3","$4"],"default"]
+9:I[79520,["$2","$3","$4"],""]
+:HL["/_next/static/chunks/2jztsn2-nk7b7.css","style"]
+:HL["/_next/static/chunks/3wjq40takvg7f.css","style"]
+a:T7e6,<style>
+#denja-cookie-bar{position:fixed;left:0;right:0;bottom:0;z-index:99990;display:none;gap:12px;align-items:center;justify-content:space-between;padding:12px 18px;background:linear-gradient(90deg,#2e1065,#4c1d95 55%,#831843);border-top:3px solid #fbbf24;box-shadow:0 -8px 24px rgba(17,24,39,.35)}
+html[data-cookie-ok] #denja-cookie-bar{display:none!important}
+#denja-cookie-bar.denja-show{display:flex}
+#denja-cookie-bar p{margin:0;color:#fff;font-size:13.5px;line-height:1.45;max-width:980px}
+#denja-cookie-bar b{color:#fde68a;font-weight:700}
+#denja-cookie-bar button{flex:none;cursor:pointer;border:0;border-radius:999px;padding:9px 22px;font-weight:800;font-size:13.5px;color:#fff;background:linear-gradient(90deg,#7c3aed,#db2777 55%,#f97316);box-shadow:0 4px 14px rgba(219,39,119,.45);transition:transform .15s ease}
+#denja-cookie-bar button:hover{transform:scale(1.05)}
+#denja-cookie-bar button:focus-visible{outline:2px solid #fbbf24;outline-offset:2px}
+@media(max-width:640px){#denja-cookie-bar{flex-direction:column;text-align:center;padding:12px 14px;gap:8px}#denja-cookie-bar button{width:100%}}
+</style>
+<div id="denja-cookie-bar" role="region" aria-label="Уведомление об использовании cookies">
+  <p>Пользуясь сайтом, вы соглашаетесь с использованием <b>cookies</b> и <b>политики конфиденциальности</b>.</p>
+  <button type="button" onclick="DenjaCookieOk()">Понятно</button>
+</div>
+<script>
+try{if(localStorage.getItem("denja_cookie_ok")==="1"){document.documentElement.setAttribute("data-cookie-ok","1")}}catch(e){}
+(function(){var b=document.getElementById("denja-cookie-bar");if(b&&!document.documentElement.hasAttribute("data-cookie-ok")){b.classList.add("denja-show")}})();
+function DenjaCookieOk(){try{localStorage.setItem("denja_cookie_ok","1")}catch(e){}document.documentElement.setAttribute("data-cookie-ok","1");var b=document.getElementById("denja-cookie-bar");if(b){b.remove()}}
+</script>e:X
+0:{"t":{"t":{"s":"","h":16,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2jztsn2-nk7b7.css","precedence":"next"}],["$","link","1",{"rel":"stylesheet","href":"/_next/static/chunks/3wjq40takvg7f.css","precedence":"next"}],["$","script","script-0",{"src":"/_next/static/chunks/3kd0gwfm-w7nu.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/0t1hhce1m6ck_.js","async":true}],["$","script","script-2",{"src":"/_next/static/chunks/0v2s381iozplq.js","async":true}]],["$","html",null,{"lang":"ru","suppressHydrationWarning":true,"children":["$","body",null,{"className":"j4Ooma_variable font-rubik antialiased bg-background text-foreground","children":[["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}],["$","$L7",null,{}],["$","link",null,{"rel":"preconnect","href":"https://quge5.com"}],["$","link",null,{"rel":"dns-prefetch","href":"https://quge5.com"}],["$","link",null,{"rel":"preconnect","href":"https://3nbf4.com"}],["$","link",null,{"rel":"dns-prefetch","href":"https://3nbf4.com"}],["$","link",null,{"rel":"preconnect","href":"https://libtl.com"}],["$","link",null,{"rel":"dns-prefetch","href":"https://libtl.com"}],["$","$L8",null,{}],["$","$L9",null,{"src":"https://quge5.com/88/tag.min.js","data-zone":"316134","data-cfasync":"false","strategy":"afterInteractive"}],["$","div",null,{"dangerouslySetInnerHTML":{"__html":"$a"}}],"$Lb","$Lc"]}]}]]}],"p":"$@d","v":null,"s":"$e"}}},"u":"$@f","b":"OYfr-r1YKVihmwETyv_ha"}
+10:I[77855,["$2","$3","$4"],"Toaster"]
+b:["$","$L10",null,{}]
+11:["$","div",null,{"children":["$","img",null,{"src":"https://mc.yandex.ru/watch/114682971","style":{"position":"absolute","left":"-9999px"},"alt":""}]}]
+c:[["$","$L9",null,{"id":"yandex-metrika","strategy":"afterInteractive","children":"(function(m,e,t,r,i,k,a){m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};m[i].l=1*new Date();k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)})(window,document,\"script\",\"https://mc.yandex.ru/metrika/tag.js\",\"ym\");ym(114682971,\"init\",{clickmap:true,trackLinks:true,accurateTrackBounce:true,webvisor:true});"}],["$","noscript",null,{"children":"$11"}]]
+e:300
+f:true
+e:C
+d:"$undefined"

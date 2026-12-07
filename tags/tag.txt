@@ -1,0 +1,60 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/3kd0gwfm-w7nu.js"
+3:"/_next/static/chunks/0t1hhce1m6ck_.js"
+4:"/_next/static/chunks/0v2s381iozplq.js"
+5:I[39756,["$2","$3","$4"],"default"]
+6:I[37457,["$2","$3","$4"],"default"]
+7:I[44000,["$2","$3","$4"],"default"]
+8:I[94895,["$2","$3","$4"],"default"]
+9:I[79520,["$2","$3","$4"],""]
+15:I[68027,["$2","$3","$4"],"default",1]
+:HL["/_next/static/chunks/2jztsn2-nk7b7.css","style"]
+:HL["/_next/static/chunks/3wjq40takvg7f.css","style"]
+:HL["/_next/static/media/a80398e50828056b-s.p.1n1ntp5se85-_.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/e683b1ee568be024-s.p.0sv86lbjkn8rn.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+a:T7e6,<style>
+#denja-cookie-bar{position:fixed;left:0;right:0;bottom:0;z-index:99990;display:none;gap:12px;align-items:center;justify-content:space-between;padding:12px 18px;background:linear-gradient(90deg,#2e1065,#4c1d95 55%,#831843);border-top:3px solid #fbbf24;box-shadow:0 -8px 24px rgba(17,24,39,.35)}
+html[data-cookie-ok] #denja-cookie-bar{display:none!important}
+#denja-cookie-bar.denja-show{display:flex}
+#denja-cookie-bar p{margin:0;color:#fff;font-size:13.5px;line-height:1.45;max-width:980px}
+#denja-cookie-bar b{color:#fde68a;font-weight:700}
+#denja-cookie-bar button{flex:none;cursor:pointer;border:0;border-radius:999px;padding:9px 22px;font-weight:800;font-size:13.5px;color:#fff;background:linear-gradient(90deg,#7c3aed,#db2777 55%,#f97316);box-shadow:0 4px 14px rgba(219,39,119,.45);transition:transform .15s ease}
+#denja-cookie-bar button:hover{transform:scale(1.05)}
+#denja-cookie-bar button:focus-visible{outline:2px solid #fbbf24;outline-offset:2px}
+@media(max-width:640px){#denja-cookie-bar{flex-direction:column;text-align:center;padding:12px 14px;gap:8px}#denja-cookie-bar button{width:100%}}
+</style>
+<div id="denja-cookie-bar" role="region" aria-label="Уведомление об использовании cookies">
+  <p>Пользуясь сайтом, вы соглашаетесь с использованием <b>cookies</b> и <b>политики конфиденциальности</b>.</p>
+  <button type="button" onclick="DenjaCookieOk()">Понятно</button>
+</div>
+<script>
+try{if(localStorage.getItem("denja_cookie_ok")==="1"){document.documentElement.setAttribute("data-cookie-ok","1")}}catch(e){}
+(function(){var b=document.getElementById("denja-cookie-bar");if(b&&!document.documentElement.hasAttribute("data-cookie-ok")){b.classList.add("denja-show")}})();
+function DenjaCookieOk(){try{localStorage.setItem("denja_cookie_ok","1")}catch(e){}document.documentElement.setAttribute("data-cookie-ok","1");var b=document.getElementById("denja-cookie-bar");if(b){b.remove()}}
+</script>f:X
+12:[["children",{"s":"__PAGE__","h":512,"d":{"r":"$L13","p":false,"v":null}}]]
+10:[["children",{"s":{"n":"tag","t":"d","k":"tag","s":[]},"h":131584,"d":{"r":"$L11","p":false,"v":"$f"},"c":"$Q12"}]]
+d:[["children",{"s":"tags","h":262656,"d":{"r":"$Le","p":false,"v":"$f"},"c":"$Q10"}]]
+0:{"P":null,"c":["","tags","tag"],"q":"","i":false,"t":{"t":{"s":"","h":262672,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2jztsn2-nk7b7.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/_next/static/chunks/3wjq40takvg7f.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/_next/static/chunks/3kd0gwfm-w7nu.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/0t1hhce1m6ck_.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/_next/static/chunks/0v2s381iozplq.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"ru","suppressHydrationWarning":true,"children":["$","body",null,{"className":"j4Ooma_variable font-rubik antialiased bg-background text-foreground","children":[["$","$L5",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L6",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}],["$","$L7",null,{}],["$","link",null,{"rel":"preconnect","href":"https://quge5.com"}],["$","link",null,{"rel":"dns-prefetch","href":"https://quge5.com"}],["$","link",null,{"rel":"preconnect","href":"https://3nbf4.com"}],["$","link",null,{"rel":"dns-prefetch","href":"https://3nbf4.com"}],["$","link",null,{"rel":"preconnect","href":"https://libtl.com"}],["$","link",null,{"rel":"dns-prefetch","href":"https://libtl.com"}],["$","$L8",null,{}],["$","$L9",null,{"src":"https://quge5.com/88/tag.min.js","data-zone":"316134","data-cfasync":"false","strategy":"afterInteractive"}],["$","div",null,{"dangerouslySetInnerHTML":{"__html":"$a"}}],"$Lb","$Lc"]}]}]]}],"p":false,"v":null},"c":"$Qd"},"h":{"r":"$L14","p":false,"v":null}},"m":"$undefined","G":["$15",["$L16","$L17"]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","p":"$undefined","d":"$undefined","b":"OYfr-r1YKVihmwETyv_ha"}
+18:I[77855,["$2","$3","$4"],"Toaster"]
+1b:I[97367,["$2","$3","$4"],"OutletBoundary"]
+1c:"$Sreact.suspense"
+1e:"ViewportBoundary"
+1f:I[97367,["$2","$3","$4"],"$1e"]
+21:"MetadataBoundary"
+22:I[97367,["$2","$3","$4"],"$21"]
+b:["$","$L18",null,{}]
+19:["$","div",null,{"children":["$","img",null,{"src":"https://mc.yandex.ru/watch/114682971","style":{"position":"absolute","left":"-9999px"},"alt":""}]}]
+c:[["$","$L9",null,{"id":"yandex-metrika","strategy":"afterInteractive","children":"(function(m,e,t,r,i,k,a){m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};m[i].l=1*new Date();k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)})(window,document,\"script\",\"https://mc.yandex.ru/metrika/tag.js\",\"ym\");ym(114682971,\"init\",{clickmap:true,trackLinks:true,accurateTrackBounce:true,webvisor:true});"}],["$","noscript",null,{"children":"$19"}]]
+e:["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L6",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}]
+11:["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L6",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}]
+13:["$","$1","c",{"children":["$L1a",[["$","script","script-0",{"src":"/_next/static/chunks/2-ue40fbvxqhl.js","async":true,"nonce":"$undefined"}]],["$","$L1b",null,{"children":["$","$1c",null,{"name":"Next.MetadataOutlet","children":"$@1d"}]}]]}]
+14:["$","$1","h",{"children":[null,["$","$L1f",null,{"children":"$L20"}],["$","$L22",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1c",null,{"name":"Next.Metadata","children":"$L23"}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}]
+16:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2jztsn2-nk7b7.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]
+17:["$","link","1",{"rel":"stylesheet","href":"/_next/static/chunks/3wjq40takvg7f.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]
+f:C
+1a:null
+20:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+24:I[27201,["$2","$3","$4"],"IconMark"]
+1d:null
+23:[["$","title","0",{"children":"ДЕНЬЖА.ТОЧКА — яркий каталог проверенных способов заработка в интернете"}],["$","meta","1",{"name":"description","content":"15 проверенных проектов для заработка в интернете и 46 финансовых продуктов: займы, карты, задания, серфинг, соцсети, фриланс, майнинг. Старт без вложений, быстрые выплаты."}],["$","meta","2",{"name":"author","content":"ДЕНЬЖА.ТОЧКА"}],["$","meta","3",{"name":"keywords","content":"заработок в интернете,задания,серфинг,соцсети,фриланс,майнинг,проверенные сайты"}],["$","meta","4",{"name":"mitgo-verification","content":"3e30bebf-83d7-4027-9293-26756a315cb1"}],["$","link","5",{"rel":"canonical","href":"https://denja-tochka.ru"}],["$","meta","6",{"property":"og:title","content":"ДЕНЬЖА.ТОЧКА — твой яркий старт в интернете-заработке"}],["$","meta","7",{"property":"og:description","content":"15 проектов и 46 финансовых продуктов. Старт без вложений. Выбирай и зарабатывай!"}],["$","meta","8",{"property":"og:url","content":"https://denja-tochka.ru"}],["$","meta","9",{"property":"og:site_name","content":"ДЕНЬЖА.ТОЧКА"}],["$","meta","10",{"property":"og:locale","content":"ru_RU"}],["$","meta","11",{"property":"og:image","content":"https://denja-tochka.ru/og/main.png"}],["$","meta","12",{"property":"og:image:width","content":"1200"}],["$","meta","13",{"property":"og:image:height","content":"630"}],["$","meta","14",{"property":"og:image:alt","content":"ДЕНЬЖА.ТОЧКА — каталог проверенных площадок для заработка"}],["$","meta","15",{"property":"og:type","content":"website"}],["$","meta","16",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","17",{"name":"twitter:title","content":"ДЕНЬЖА.ТОЧКА — твой яркий старт в интернете-заработке"}],["$","meta","18",{"name":"twitter:description","content":"15 проектов и 46 финансовых продуктов. Старт без вложений. Выбирай и зарабатывай!"}],["$","meta","19",{"name":"twitter:image","content":"https://denja-tochka.ru/og/main.png"}],["$","link","20",{"rel":"icon","href":"data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><defs><linearGradient id='g' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='%237c3aed'/><stop offset='1' stop-color='%23db2777'/></linearGradient></defs><rect width='100' height='100' rx='22' fill='url(%23g)'/><circle cx='50' cy='50' r='33' fill='%23fbbf24' stroke='%23f59e0b' stroke-width='5'/><text x='50' y='65' font-size='42' font-weight='bold' text-anchor='middle' fill='%23782d0b' font-family='Arial,sans-serif'>%E2%82%BD</text></svg>"}],["$","$L24","21",{}]]

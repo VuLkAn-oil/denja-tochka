@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<title>Переход к партнёру… | ДЕНЬЖА.ТОЧКА</title>
+<script>
+/* Статический шлюз офферных ссылок (30.11.2026) — аналог серверного /go
+   для GitHub Pages. Правила те же: белый список хостов, отсев явных ботов
+   (headless/webdriver, краулерные UA). JS у не-браузеров не исполняется —
+   краулеры до партнёрской ссылки не доходят в принципе. */
+(function () {
+  try {
+    var q = new URLSearchParams(location.search).get('to');
+    if (!q) { location.replace('/'); return; }
+    var u = new URL(q);
+    var ok = ['pxl.leads.su', 'leads.su', 'webmaster.leads.su'];
+    if (ok.indexOf(u.hostname) < 0) { location.replace('/'); return; }
+    var ua = navigator.userAgent || '';
+    var bot = /(headless|bot|crawl|spider|slurp|curl|wget|python|java\/|okhttp|go-http|httpclient|libwww|scrapy|phantom|puppeteer|playwright|axios|node-fetch)/i;
+    if (navigator.webdriver === true || !ua || bot.test(ua)) {
+      location.replace('/'); return;
+    }
+    location.replace(u.toString());
+  } catch (e) { location.replace('/'); }
+})();
+</script>
+<style>body{font-family:system-ui,-apple-system,sans-serif;padding:3rem 1rem;text-align:center;color:#243447}</style>
+</head>
+<body>
+<p><strong>Переходим к партнёру…</strong></p>
+<p>Если переход не сработал, включите JavaScript.</p>
+<p><a href="/">Вернуться на denja-tochka.ru</a></p>
+<script>
+/* Cookie-плашка ДЕНЬЖА.ТОЧКА (владелец 07.12.2026) — hydration-safe, создаётся после гидратации */
+(function(){
+var CSS="#denja-cookie-bar{position:fixed;left:0;right:0;bottom:0;z-index:99990;display:none;gap:12px;align-items:center;justify-content:space-between;padding:12px 18px;background:linear-gradient(90deg,#2e1065,#4c1d95 55%,#831843);border-top:3px solid #fbbf24;box-shadow:0 -8px 24px rgba(17,24,39,.35)}#denja-cookie-bar.denja-show{display:flex}#denja-cookie-bar p{margin:0;color:#fff;font-size:13.5px;line-height:1.45;max-width:980px}#denja-cookie-bar b{color:#fde68a;font-weight:700}#denja-cookie-bar button{flex:none;cursor:pointer;border:0;border-radius:999px;padding:9px 22px;font-weight:800;font-size:13.5px;color:#fff;background:linear-gradient(90deg,#7c3aed,#db2777 55%,#f97316);box-shadow:0 4px 14px rgba(219,39,119,.45);transition:transform .15s ease}#denja-cookie-bar button:hover{transform:scale(1.05)}#denja-cookie-bar button:focus-visible{outline:2px solid #fbbf24;outline-offset:2px}@media(max-width:640px){#denja-cookie-bar{flex-direction:column;text-align:center;padding:12px 14px;gap:8px}#denja-cookie-bar button{width:100%}}";
+function add(){
+  if(document.getElementById('denja-cookie-bar'))return;
+  var ok=false;try{ok=localStorage.getItem('denja_cookie_ok')==='1'}catch(e){ok=true}
+  if(ok)return;
+  var st=document.createElement('style');st.textContent=CSS;
+  var d=document.createElement('div');d.id='denja-cookie-bar';d.className='denja-show';
+  d.setAttribute('role','region');d.setAttribute('aria-label','Уведомление об использовании cookies');
+  d.innerHTML='<p>Пользуясь сайтом, вы соглашаетесь с использованием <b>cookies</b> и <b>политики конфиденциальности</b>.</p><button type="button">Понятно</button>';
+  d.querySelector('button').addEventListener('click',function(){
+    try{localStorage.setItem('denja_cookie_ok','1')}catch(e){}
+    d.remove();
+  });
+  document.body.appendChild(st);document.body.appendChild(d);
+}
+if(document.readyState==='loading'){document.addEventListener('DOMContentLoaded',add)}else{add()}
+})();
+</script>
+</body>
+</html>
